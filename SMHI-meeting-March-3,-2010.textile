@@ -3,18 +3,17 @@ h1. Agenda
 Meeting starting at 12:00 
 Ending around 17:00
 
-# Lunch
-# mpop - Status and plans (Martin)
-# mipp - Status and plans (Lars)
-# pyresample - Status and plans (Esben)
-# Information model (Adam)
-# Future plans
-     #.# Database oriented processing (Esben)
-     #.# System design ideas (Martin)
-     #.# Discussion
-
-# Actions and next meeting
-# Prepare presentation for Nordsat meeting
+1) Lunch
+2) mpop - Status and plans (Martin)
+3) mipp - Status and plans (Lars)
+4) pyresample - Status and plans (Esben)
+5) Information model (Adam)
+6) Future plans:
+     * Database oriented processing (Esben)
+     * System design ideas (Martin)
+     *Discussion
+7) Actions and next meeting
+8) Prepare presentation for Nordsat meeting
 
 __Of course each point is open for discussion as needed__
 
@@ -26,10 +25,10 @@ Meeting participants: Esben S Nielsen and Lars Ørum Rasmussen (DMI
 Anna Geidne, Martin Raspaud and Adam Dybbroe (SMHI)
 1) Lunch was good.
 Adam writes the minutes.
-2) Martin presented the mpop status and plans
+2) Martin presented the *mpop* status and plans
 A little discussion on overlays (coastlines and political borders). mpop currently adopts the PPS overlay interface, but this will be decoupled. We will still need to be able to overlay contours for internal use (not for external product dissemination) but it is low priority. Check GMT contours. DMI use GMT for contour overlays. PPS reads one static file (which is not even global) directly in Python and use PIL. Go for a simple solution.
  
-3) Lars presented the mipp software - status and plans
+3) Lars presented the *mipp* software - status and plans
 We discussed that hdf5dmi.py should be placed outside the package.
 Also mipp should take care of missing segments (make sure mipp does not break down if a segment is missing which happens occasionally).
 Slicing is needed: Should make it possible to extract only a subset of the whole (geostationary) satellite disc
@@ -39,16 +38,15 @@ We need to extend and define a common configuration file format. At the moment m
 
 Coffee
 
-4) pyresample overview by Esben.
+4) *pyresample* overview by Esben.
 Esben briefly described the re-projection method implemented in pyresample.
 The trick is to map both the input array and the output (target) area onto the same 3d Cartesian grid.
 kd-tree algorithm (scipy) is used for fast nearest neighbor search.
 
 5) Information model
-Adam presented the result on a quick survey on existing standards and info models and made a proposal to go for the ODIM model with satellite extensions. After some discussion this approach was abandoned. It was decided to continue the homework on both DMI and SMHI to continue the surveys on existing info-models. But in order to get going, and unless other attractive solutions on info models appear we will stick to the standard outlined by the NeCDF Climate and Forecast (CF) metadata Conventions.
+Adam presented the result on a quick survey on existing standards and info models and made a proposal to go for the ODIM model with satellite extensions. After some discussion this approach was abandoned. It was decided to continue the homework on both DMI and SMHI to continue the surveys on existing info-models. But in order to get going, and unless other attractive solutions on info models appear we will stick to the standard outlined by the NetCDF Climate and Forecast (CF) metadata Conventions.
 
 6) Future plans
-
 
 
 7) Next meeting. Week 24 at DMI is proposed.
