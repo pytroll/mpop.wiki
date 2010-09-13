@@ -20,7 +20,6 @@ Of course each point is open for discussion as needed.
 
 
 h1. Summary minutes
-===============
 
 Esben & Lars arrived around 12:30 (train delayed)
 Meeting participants: Esben S Nielsen and Lars Ørum Rasmussen (DMI
@@ -28,10 +27,15 @@ Anna Geidne, Martin Raspaud and Adam Dybbroe (SMHI)
 1) Lunch was good.
 Adam writes the minutes.
 2) Martin presented the mpop status and plans
+A little discussion on overlays (coastlines and political borders). mpop currently adopts the PPS overlay interface, but this will be decoupled. We will still need to be able to overlay contours for internal use (not for external product dissemination) but it is low priority. Check GMT contours. DMI use GMT for contour overlays. PPS reads one static file (which is not even global) directly in Python and use PIL. Go for a simple solution.
+ 
 3) Lars presented the mipp software - status and plans
 We discussed that hdf5dmi.py should be placed outside the package.
 Also mipp should take care of missing segments (make sure mipp does not break down if a segment is missing which happens occasionally).
 Slicing is needed: Should make it possible to extract only a subset of the whole (geostationary) satellite disc
 Simplify the interface.
 Check for possible (vicarious) calibration information for Met-7. Currently the data handled by mipp is not calibrated - no physical units (8 bit counts - no Tbs/Rad)
+We need to extend and define a common configuration file format. At the moment mpop and mipp has different configuration file formats.
+
+Coffee
 
