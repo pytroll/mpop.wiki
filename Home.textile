@@ -8,7 +8,7 @@ The MPPP has now readers for the following satellites/formats:
 
 * Meteosat 09, getting level 1b data through the NWCLIB provided in MSG.
 * Noaa 15, 17, 18, 19, Metop-A getting level 1b through AHAMAP
-* Experimental Modis support with level 1a data converted to hdf5 support.
+* Experimental Modis (Terra/Aqua) support with level 1a data converted to hdf5 support.
 
 
 h2. Installing an MSG production environment with MPPP
