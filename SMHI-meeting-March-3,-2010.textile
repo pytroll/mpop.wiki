@@ -1,0 +1,19 @@
+Draft Agenda
+
+Meeting starting at 12:00 
+Ending around 17:00
+
+1) Lunch
+2) mpop - Status and plans (Martin)
+3) mipp - Status and plans (Lars)
+4) pyresample - Status and plans (Esben)
+5) Information model (Adam)
+6) Future plans
+     6.1 Database oriented processing (Esben)
+     6.2 System design ideas (Martin)
+     6.3 Discussion
+
+7) Actions and next meeting
+8) Prepare presentation for Nordsat meeting
+
+Of course each point is open for discussion as needed.
