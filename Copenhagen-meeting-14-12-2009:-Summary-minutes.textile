@@ -1,15 +1,14 @@
-Here comes some short notes on what we discussed and agreed...
 
-- Actions:
-  - Martin: Setup an area at github (upload git-repository of MPPP)
-  - Martin: Write/make available/locate "git for dummies"
-  - DMI: Installing and test MPPP package at DMI - MSG support only - feedback to SMHI
-  - DMI: Enhance MPPP to handle GOES and Met7 data
-  - DMI: Adapt MPPP to produce DMI final products (e.g. Tiff for Ninjo)
-  - DMI: Finalise the Python-resampler and integrate it with the MPPP
+h1. Actions:
+  # Martin: Setup an area at github (upload git-repository of MPPP)
+  # Martin: Write/make available/locate "git for dummies"
+  # DMI: Installing and test MPPP package at DMI - MSG support only - feedback to SMHI
+  # DMI: Enhance MPPP to handle GOES and Met7 data
+  # DMI: Adapt MPPP to produce DMI final products (e.g. Tiff for Ninjo)
+  # DMI: Finalise the Python-resampler and integrate it with the MPPP
 
-  - Working Document on Meta data structures and file formats:
-    - All: Investigate existing information models (Eumetsat, NOAA/NASA - NPP/NPOESS)
-    - Wiki/Working Document
-    - Diagram of design strategy 
-    - List of readers/current status
+  # Working Document on Meta data structures and file formats:
+    # All: Investigate existing information models (Eumetsat, NOAA/NASA - NPP/NPOESS)
+    # Wiki/Working Document
+    # Diagram of design strategy 
+    # List of readers/current status
