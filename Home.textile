@@ -6,20 +6,20 @@ h2. Current readers in MPPP
 
 The MPPP has now readers for the following satellites/formats:
 
-- Meteosat 09, getting level 1b data through the NWCLIB provided in MSG.
-- Noaa 15, 17, 18, 19, Metop-A getting level 1b through AHAMAP
-- Experimental Modis support with level 1a data converted to hdf5 support.
+* Meteosat 09, getting level 1b data through the NWCLIB provided in MSG.
+* Noaa 15, 17, 18, 19, Metop-A getting level 1b through AHAMAP
+* Experimental Modis support with level 1a data converted to hdf5 support.
 
 
 h2. Installing an MSG production environment with MPPP
 
 h3. Dependencies
 
-- MSG package v.2009
-- HLHDF package v.0.7.7
-- ACPG package v.2.03
-- GDAL package v>=1.5
-- MPP package v.0.2
+* MSG package v.2009
+* HLHDF package v.0.7.7
+* ACPG package v.2.03
+* GDAL package v>=1.5
+* MPP package v.0.2
 
 The MSG package is needed for the PGE generation and the lib to access the raw
 data. It comes with all its dependencies included.
@@ -31,7 +31,7 @@ MPPP is needed for composite generation. It depends on the precited packages.
 
 h3. Installation steps
 
-- Install MSG (see provided documentation)
-- Install HLHDF (see provided documentation)
-- Install ACPG (see provided documentation)
-- Install MPPP (see MPPP documentation, "Installation" section)
+* Install MSG (see provided documentation)
+* Install HLHDF (see provided documentation)
+* Install ACPG (see provided documentation)
+* Install MPPP (see MPPP documentation, "Installation" section)
