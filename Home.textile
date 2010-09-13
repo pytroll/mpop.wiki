@@ -35,3 +35,5 @@ h3. Installation steps
 * Install HLHDF (see provided documentation)
 * Install ACPG (see provided documentation)
 * Install MPPP (see MPPP documentation, "Installation" section)
+* Edit the product list (etc/products.py)
+* Insert the MPPP script (bin/meteosat_pp) in the MSG task manager.
