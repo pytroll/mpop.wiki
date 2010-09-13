@@ -1,4 +1,3 @@
-
 h1. Actions:
   # Martin: Setup an area at github (upload git-repository of MPPP)
   # Martin: Write/make available/locate "git for dummies"
@@ -7,8 +6,8 @@ h1. Actions:
   # DMI: Adapt MPPP to produce DMI final products (e.g. Tiff for Ninjo)
   # DMI: Finalise the Python-resampler and integrate it with the MPPP
 
-  # Working Document on Meta data structures and file formats:
-    # All: Investigate existing information models (Eumetsat, NOAA/NASA - NPP/NPOESS)
-    # Wiki/Working Document
-    # Diagram of design strategy 
-    # List of readers/current status
+h2. Actions on "Working Document on Meta data structures and file formats":
+  # All: Investigate existing information models (Eumetsat, NOAA/NASA - NPP/NPOESS)
+  # Wiki/Working Document
+  # Diagram of design strategy 
+  # List of readers/current status
