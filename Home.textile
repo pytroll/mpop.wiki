@@ -1,17 +1,17 @@
-Welcome to the MPPP wiki!
+Welcome to the MPoP wiki!
 
 For those who are used to subversion, here is a usefull GIT "tutorial":http://git.or.cz/course/svn.html
 
-h2. Current readers in MPPP
+h2. Current readers in MPoP
 
-The MPPP has now readers for the following satellites/formats:
+The MPoP has now readers for the following satellites/formats:
 
 * Meteosat 09, getting level 1b data through the NWCLIB provided in MSG.
 * Noaa 15, 17, 18, 19, Metop-A getting level 1b through AHAMAP
 * Experimental Modis (Terra/Aqua) support with level 1a data converted to hdf5 support.
 
 
-h2. Installing an MSG production environment with MPPP
+h2. Installing an MSG production environment with MPoP
 
 h3. Dependencies
 
@@ -27,13 +27,13 @@ HLHDF is needed for HDF5 access. It requires HDF5 1.8.*. We use 1.8.3.
 ACPG is needed for the projection part and the cloudtype and ctth writers. It
 requires the Usgs Proj.4 library.
 GDAL is needed for geotiff creation.
-MPPP is needed for composite generation. It depends on the precited packages.
+MPoP is needed for composite generation. It depends on the precited packages.
 
 h3. Installation steps
 
 * Install MSG (see provided documentation)
 * Install HLHDF (see provided documentation)
 * Install ACPG (see provided documentation)
-* Install MPPP (see MPPP documentation, "Installation" section)
+* Install MPoP (see MPoP documentation, "Installation" section)
 * Edit the product list (etc/products.py)
-* Insert the MPPP script (bin/meteosat_pp) in the MSG task manager.
+* Insert the MPoP script (bin/meteosat_pp) in the MSG task manager.
