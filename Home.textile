@@ -1,3 +1,5 @@
 Welcome to the MPPP wiki!
 
+For those who are used to subversion, here is a usefull GIT "tutorial":http://git.or.cz/course/svn.html
+
 More to come...
