@@ -11,7 +11,8 @@ Ending around 17:00
 6) Future plans:
      * Database oriented processing (Esben)
      * System design ideas (Martin)
-     *Discussion
+     * Discussion
+
 7) Actions and next meeting
 8) Prepare presentation for Nordsat meeting
 
