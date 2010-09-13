@@ -2,4 +2,10 @@ Welcome to the MPPP wiki!
 
 For those who are used to subversion, here is a usefull GIT "tutorial":http://git.or.cz/course/svn.html
 
-More to come...
+h2. Current readers in MPPP
+
+The MPPP has now readers for the following satellites/formats:
+
+- Meteosat 09, getting level 1b data through the NWCLIB provided in MSG.
+- Noaa 15, 17, 18, 19, Metop-A getting level 1b through AHAMAP
+- Experimental Modis support with level 1a data converted to hdf5 support.
