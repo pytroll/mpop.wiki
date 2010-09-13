@@ -19,13 +19,14 @@ Ending around 17:00
 Of course each point is open for discussion as needed.
 
 
-Summary minutes
+h1. Summary minutes
 ===============
 
 Esben & Lars arrived around 12:30 (train delayed)
 Meeting participants: Esben S Nielsen and Lars Ørum Rasmussen (DMI
 Anna Geidne, Martin Raspaud and Adam Dybbroe (SMHI)
-1) Lunch was good
+1) Lunch was good.
+Adam writes the minutes.
 2) Martin presented the mpop status and plans
 3) Lars presented the mipp software - status and plans
 We discussed that hdf5dmi.py should be placed outside the package.
