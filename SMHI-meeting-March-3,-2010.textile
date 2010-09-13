@@ -45,7 +45,7 @@ The trick is to map both the input array and the output (target) area onto the s
 kd-tree algorithm (scipy) is used for fast nearest neighbor search.
 
 5) Information model
-Adam presented the result on a quick survey on existing standards and info models and made a proposal to go for the ODIM model with satellite extensions. After some discussion this approach was abandoned. It was decided to continue the homework on both DMI and SMHI to continue the surveys on existing info-models. But in order to get going, and unless other attractive solutions on info models appear we will stick to the standard outlined by the NetCDF Climate and Forecast (CF) metadata Conventions.
+Adam presented the result on a quick survey on existing standards and info models and made a proposal to go for the ODIM model with satellite extensions. After some discussion this approach was abandoned. It was decided to continue the homework on both DMI and SMHI to continue the surveys on existing info-models. But in order to get going, and unless other attractive solutions for a suitable information model emerge it was decided to start using the information model provided by the standard outlined in the NetCDF Climate and Forecast (CF) metadata Conventions. However, we need to study the CT standard in more detail. The information model of our choice must comply with the INSPIRE directive and the OGC standards. If this is not the case to day, we need to be confident that this will be the case in the near future. 
 
 6) Future plans
 
