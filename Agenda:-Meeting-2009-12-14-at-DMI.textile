@@ -7,11 +7,11 @@ DMI, Lyngbyvej 100, Copenhagen
 Morning session 9-12 with presentations of productions systems and first discussions on candidate common projects:
 
 h3. Presentation of the SMHI satellite data production system
-   bq. Recent developments with a unified stand alone package for the production of cartographic RGB images from Polar and Geostationary satellite data using libraries from NWCSAF PPS and MSG packages + Demo.
-   bq. Discussion
+   p. Recent developments with a unified stand alone package for the production of cartographic RGB images from Polar and Geostationary satellite data using libraries from NWCSAF PPS and MSG packages + Demo.
+   p. Discussion
 
 h3. Presentation from DMI
-   bq. Discussion
+   p. Discussion
 
 h3. First loose (brainstorming) discussions on candidate common projects 
    (If time allows, otherwise after lunch)
