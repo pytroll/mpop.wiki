@@ -39,3 +39,8 @@ We need to extend and define a common configuration file format. At the moment m
 
 Coffee
 
+4) pyresample overview by Esben.
+Esben briefly described the re-projection method implemented in pyresample.
+The trick is to map both the input array and the output (target) area onto the same 3d Cartesian grid.
+kd-tree algorithm (scipy) is used for fast nearest neighbor search.
+
