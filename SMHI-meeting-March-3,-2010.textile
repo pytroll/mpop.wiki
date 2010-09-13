@@ -30,7 +30,7 @@ Adam writes the minutes.
 A little discussion on overlays (coastlines and political borders). mpop currently adopts the PPS overlay interface, but this will be decoupled. We will still need to be able to overlay contours for internal use (not for external product dissemination) but it is low priority. Check GMT contours. DMI use GMT for contour overlays. PPS reads one static file (which is not even global) directly in Python and use PIL. Go for a simple solution.
  
 3) Lars presented the *mipp* software - status and plans
-See [[mipp.pdf]]
+See mipp.pdf on these pages.
 We discussed that hdf5dmi.py should be placed outside the package.
 Also mipp should take care of missing segments (make sure mipp does not break down if a segment is missing which happens occasionally).
 Slicing is needed: Should make it possible to extract only a subset of the whole (geostationary) satellite disc
@@ -49,7 +49,7 @@ kd-tree algorithm (scipy) is used for fast nearest neighbor search.
 Adam presented the result on a quick survey on existing standards and info models and made a proposal to go for the ODIM model with satellite extensions. After some discussion this approach was abandoned. It was decided to continue the homework on both DMI and SMHI to continue the surveys on existing info-models. But in order to get going, and unless other attractive solutions for a suitable information model emerge it was decided to start using the information model provided by the standard outlined in the NetCDF Climate and Forecast (CF) metadata Conventions. However, we need to study the CT standard in more detail. The information model of our choice must comply with the INSPIRE directive and the OGC standards. If this is not the case to day, we need to be confident that this will be the case in the near future. 
 
 6) Future plans
-
+See db_aspects.pdf on these pages.
 
 7) Next meeting. Week 24 at DMI is proposed.
 It was suggested to invite Anders Henja, to present the ongoing work with the Baltrad technical platform. 
