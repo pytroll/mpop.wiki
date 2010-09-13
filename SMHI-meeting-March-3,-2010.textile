@@ -30,6 +30,7 @@ Adam writes the minutes.
 A little discussion on overlays (coastlines and political borders). mpop currently adopts the PPS overlay interface, but this will be decoupled. We will still need to be able to overlay contours for internal use (not for external product dissemination) but it is low priority. Check GMT contours. DMI use GMT for contour overlays. PPS reads one static file (which is not even global) directly in Python and use PIL. Go for a simple solution.
  
 3) Lars presented the *mipp* software - status and plans
+See [[mipp.pdf]]
 We discussed that hdf5dmi.py should be placed outside the package.
 Also mipp should take care of missing segments (make sure mipp does not break down if a segment is missing which happens occasionally).
 Slicing is needed: Should make it possible to extract only a subset of the whole (geostationary) satellite disc
