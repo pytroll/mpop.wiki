@@ -1,49 +1,47 @@
-h1. Suggestions for concrete plans:
-∘ Resampling
-∘ MPPP
-‣ Provide to DMI
-‣ Implementation at DMI
-‣ Extentions to GOES and Met7 for example
+h3. Suggestions for concrete plans:
+* Resampling
+* MPPP
+* Provide to DMI
+* Implementation at DMI
+* Extentions to GOES and Met7 for example
 
-2) Long term goal / vision
-∘ Same software in production system
-∘ Extend to nordic community (Nordmet) 
+h3. Long term goal / vision
+* Same software in production system
+* Extend to nordic community (Nordmet) 
 
+h3. Information model
+* Meta Data structure
+* File formas (netCDF & HDF5?) and implementation
+* Python Class
+We need to relate to OpenDAP
 
-3) Information model
-∘ Meta Data structure
-∘ File formas (netCDF & HDF5?) and implementation
-∘ Python Class
-		
-	We need to relate to OpenDAP
+h3. Tools and standards
+* Wiki / Repository
+* Documentation
+* Restructured text
+* Sphynx
 
-4) Tools and standards
-∘ Wiki / Repository
-∘ Documentation
-‣ Restructured text
-‣ Sphynx
-‣ 
-∘ 3rd party SW:
-‣ pydap
-‣ h5py / pyhl
-‣ Python interfaces to proj: smhi/pps interface pyproj and another "official" pyproj
-‣ gdal
-‣ numpy & PIL
-‣ python 2.6 and 3.0 ???
-‣ pyLint and PEP8
-‣ pylab
-‣ SciPy
-‣ Rpy
-‣ Proj.4
-‣ SQLAlchemy (Object Relation Manager)
-‣ pygrib2?
+h4. 3rd party SW:
+* pydap
+* h5py / pyhl
+* Python interfaces to proj: smhi/pps interface pyproj and another "official" pyproj
+* gdal
+* numpy & PIL
+* python 2.6 and 3.0 ???
+* pyLint and PEP8
+* pylab
+* SciPy
+* Rpy
+* Proj.4
+* SQLAlchemy (Object Relation Manager)
+* pygrib2?
 
 
-∘ Version control
-‣ Git
+h4. Version control
+* Git
 
 
-h2. Actions:
+h3. Actions:
   # Martin: Setup an area at github (upload git-repository of MPPP)
   # Martin: Write/make available/locate "git for dummies"
   # DMI: Installing and test MPPP package at DMI - MSG support only - feedback to SMHI
@@ -51,8 +49,8 @@ h2. Actions:
   # DMI: Adapt MPPP to produce DMI final products (e.g. Tiff for Ninjo)
   # DMI: Finalise the Python-resampler and integrate it with the MPPP
   
-h2. Less concrete actions
-h3. Working Document on Meta data structures and file formats:
+h3. Less concrete actions
+h4. Working Document on Meta data structures and file formats:
   # All: Investigate existing information models (Eumetsat, NOAA/NASA - NPP/NPOESS)
   # Wiki/Working Document
   # Diagram of design strategy 
