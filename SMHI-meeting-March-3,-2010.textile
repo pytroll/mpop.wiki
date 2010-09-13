@@ -44,3 +44,16 @@ Esben briefly described the re-projection method implemented in pyresample.
 The trick is to map both the input array and the output (target) area onto the same 3d Cartesian grid.
 kd-tree algorithm (scipy) is used for fast nearest neighbor search.
 
+5) Information model
+Adam presented the result on a quick survey on existing standards and info models and made a proposal to go for the ODIM model with satellite extensions. After some discussion this approach was abandoned. It was decided to continue the homework on both DMI and SMHI to continue the surveys on existing info-models. But in order to get going, and unless other attractive solutions on info models appear we will stick to the standard outlined by the NeCDF Climate and Forecast (CF) metadata Conventions.
+
+6) Future plans
+
+
+
+7) Next meeting. Week 24 at DMI is proposed.
+It was suggested to invite Anders Henja, to present the ongoing work with the Baltrad technical platform. 
+
+8) Presentation to Nordsat group Thursday
+Adam with the help of the group will make a summary from the agenda and minutes here on the gitHub
+
