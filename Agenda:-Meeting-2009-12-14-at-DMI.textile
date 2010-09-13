@@ -1,0 +1,21 @@
+h1. Common efforts towards more optimised real-time satellite data production systems at DMI and SMHI
+
+Planning meeting to find synergies and define common projects
+Monday December 14, 2009
+DMI, Lyngbyvej 100, Copenhagen
+
+Morning session 9-12 with presentations of productions systems and first discussions on candidate common projects:
+
+h3. Presentation of the SMHI satellite data production system
+   bq. Recent developments with a unified stand alone package for the production of cartographic RGB images from Polar and Geostationary satellite data using libraries from NWCSAF PPS and MSG packages + Demo.
+   bq. Discussion
+
+h3. Presentation from DMI
+   bq. Discussion
+
+h3. First loose (brainstorming) discussions on candidate common projects 
+   (If time allows, otherwise after lunch)
+
+*Lunch 12-13* 
+
+h3. Afternoon session 13-15 with further discussions and preliminary definitions on common projects.
