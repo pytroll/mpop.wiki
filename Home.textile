@@ -11,29 +11,3 @@ The MPoP has now readers for the following satellites/formats:
 * Experimental Modis (Terra/Aqua) support with level 1a data converted to hdf5 support.
 
 
-h2. Installing an MSG production environment with MPoP
-
-h3. Dependencies
-
-* MSG package v.2009
-* HLHDF package v.0.7.7
-* ACPG package v.2.03
-* GDAL package v>=1.5
-* MPP package v.0.2
-
-The MSG package is needed for the PGE generation and the lib to access the raw
-data. It comes with all its dependencies included.
-HLHDF is needed for HDF5 access. It requires HDF5 1.8.*. We use 1.8.3.
-ACPG is needed for the projection part and the cloudtype and ctth writers. It
-requires the Usgs Proj.4 library.
-GDAL is needed for geotiff creation.
-MPoP is needed for composite generation. It depends on the precited packages.
-
-h3. Installation steps
-
-* Install MSG (see provided documentation)
-* Install HLHDF (see provided documentation)
-* Install ACPG (see provided documentation)
-* Install MPoP (see MPoP documentation, "Installation" section)
-* Edit the product list (etc/products.py)
-* Insert the MPoP script (bin/meteosat_pp) in the MSG task manager.
