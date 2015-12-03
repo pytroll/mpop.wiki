@@ -8,6 +8,8 @@ The scientific user explores the data and prototypes new algorithms. It needs ac
 
 To load the data should be a simple 1-step procedure. At load time, the user provides the data and metadata he/she needs, and if some items are unavailable/unaccessible, the user should be informed in a gentle but clear way (ie. no crash). The data and metadata available from the file have to be explorable, so that the user don’t need to guess what the (meta)data is called.
 
+Loading the data should allow for loading small excerpts at the time, so that just an given area is covered.
+
 The data container (scene) should be able to have different versions of the same band (different resolutions, calibrations, satellite/sensors).
 
 In order to process the data, the basic array operations need to be available to the user in a non-cumbersome way (eg arithmetic operations). When combining datasets, the relevant metadata should be kept, while the irrelevant one should be removed (eg wavelength should not be present in the result of `band 0.6um + band 0.8um`).
