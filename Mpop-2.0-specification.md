@@ -14,6 +14,8 @@ In order to process the data, the basic array operations need to be available to
 
 Visualization of the data is important and should be an easy one-line, like eg `show(my_dataset)`. In a similar way, saving the data to disk should be simple, for example `save(dataset, filename)`, with sensible defaults provided depending on the filename extension (eg. geotiff for `.tif`, netcdf for `.nc`). Saving several datasets at once would be nice to have.
 
+Resampling of the dataset should be easily available, with sensible defaults. The list of available resampling methods should be available from the command line.
+
 Coastline/graticule overlay should also be easy.
 
 Memory footprint should be as small as possible, since the user will most likely run on a desktop computer.
@@ -26,8 +28,18 @@ For the installation, mpop should be automatically installable and available fro
 
 The memory footprint of mpop have to be stable since the python process can be running for long periods of time.
 
+Reading the data should close the files properly as soon as the data is read.
+
+The metadata of the datasets need to be available at save time in order to be able to save files given file patterns. The resulting filename should be available for easy copy/linking to other places.
+
+### Scenario 4: migration from mpop 1
+
+Documentation/script on how to migrate custom readers to mpop 2 should be available
+Documentation/script on how to migrate custom composites to mpop 2 should be available.
+
 ## Non goals
 This version will *not* support the following:
-backward compatibility for mpop 1
+
+ * backward compatibility for mpop 1
 
 
