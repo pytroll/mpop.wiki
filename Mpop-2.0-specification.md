@@ -12,6 +12,8 @@ The data container (scene) should be able to have different versions of the same
 
 In order to process the data, the basic array operations need to be available to the user in a non-cumbersome way (eg arithmetic operations). When combining datasets, the relevant metadata should be kept, while the irrelevant one should be removed (eg wavelength should not be present in the result of `band 0.6um + band 0.8um`).
 
+Available composites for a given sensor/platform should be available from the command line.
+
 Visualization of the data is important and should be an easy one-line, like eg `show(my_dataset)`. In a similar way, saving the data to disk should be simple, for example `save(dataset, filename)`, with sensible defaults provided depending on the filename extension (eg. geotiff for `.tif`, netcdf for `.nc`). Saving several datasets at once would be nice to have.
 
 Resampling of the dataset should be easily available, with sensible defaults. The list of available resampling methods should be available from the command line.
