@@ -34,6 +34,8 @@ Reading the data should close the files properly as soon as the data is read.
 
 The metadata of the datasets need to be available at save time in order to be able to save files given file patterns. The resulting filename should be available for easy copy/linking to other places.
 
+Updates to non-core parts (eg. product configs, new composites) should be doable without restarting so that operational production is not interrupted.
+
 ### Scenario 4: migration from mpop 1
 
 Documentation/script on how to migrate custom readers to mpop 2 should be available
