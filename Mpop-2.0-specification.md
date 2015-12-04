@@ -24,9 +24,41 @@ Coastline/graticule overlay should also be easy.
 
 Memory footprint should be as small as possible, since the user will most likely run on a desktop computer.
 
-### Scenario 2: as a lib in P2G
+### Scenario 2: as a library in Polar2Grid
 
-### Scenario 3: as a lib in trollduction
+Polar2Grid is an all-in-one pre-compiled 64-bit Linux tarball that provides individual bash scripts to create gridded images of satellite imagery data. Mpop 2.0 will act as the internal library used by a future version of Polar2Grid. Eventually Mpop 2.0 will replace all of the core functionality of Polar2Grid. Mpop 2.0 must be able to replace the existing features of Polar2Grid. Not all features must be implemented for the initial versions of Mpop 2.0, but they must not be prohibited by the design.
+
+Polar2Grid is primarily a command line interface on top of python and may be executed by "non-programmers" or users who are unfamiliar with the details of file formats, projections, resampling, or programming languages concepts or syntax. As such, Mpop 2.0 must allow execution of core features to be configurable via either a configuration file or via high-level arguments that can be passed via a command line interface. Mpop 2.0 must provide logical builtin defaults (file configurable where possible) so that parameters that *must* be passed by users is limited. Parameters passed should not require deep knowledge of scientific or programming concepts. For example, due to the command line interface of Polar2Grid, passing a dictionary to a library function/method can not be required. Informative "INFO" log messages must provide progress information that can be understood by users of any experience level as processing is stepped through. This is especially important before long running processes like resampling that can take a long time.
+
+Mpop 2.0 must provide comparable performance to the previous version of Polar2Grid. Comparable performance means that on the same hardware creating the same images from the same input data files would take about the same execution time. Memory usage is also a concern, but most users should not notice a difference in run time between non-Mpop version of Polar2Grid and Mpop versions of Polar2Grid.
+
+Mpop 2.0 must allow for remapping to multiple areas in a simple interface ("for" loop is acceptable) regardless of what areas are being mapped to. Similarly multiple output formats should be allowed in the same processing instance, although this is not currently supported by Polar2Grid. It should also be simple to remap all datasets that were requested by the user in 1 or 2 calls from the highest level interface. This is important for the Elliptical Weighted Averaging resampling algorithm that Polar2Grid uses because it can have performance advantages to remap multiple datasets at the same time. Often times Polar2Grid needs to remap both radiance data and categorical data so Mpop 2.0 must be able to have configurable remapping parameters based on sensor or data type. For example, a cloud mask should not be resampled with an interpolation algorithm, but rather something like nearest neighbor.
+
+One important feature that has been requested for Polar2Grid, but is not currently implemented would allow for area/grid definitions of various parameters. For example, some users only know their Area's center longitude and latitude and a radius (meters). Some users know a bounding box and a number of pixels or pixel resolution. Others know the upper-left origin and number of pixels and pixel resolution. Some users may know the geographic bounds of their Area, but know nothing about projections or what projections produce minimally distorted images for their Area. Default projections for an Area based on location will allow inexperienced users to view their data in a good looking image. Mpop 2.0 grid configurations should not prohibit these as input area definitions.
+
+Other features not mentioned above that Polar2Grid currently provides that should be reproduced:
+
+ - Read data for the following input formats:
+   - VIIRS SDR
+   - VIIRS EDR
+   - MODIS L1B
+   - Corrected Reflectance (both from external corrected reflectance software or runtime correction)
+   - AVHRR AAPP L1B
+ - Remap to built in and user defined and configurable grids/areas
+ - Remap to static areas where all parameters are specified before execution
+ - Remap to dynamic areas where some parameters may be determined at runtime to fit the data being remapped
+ - Remap with various algorithms (nearest neighbor, EWA, etc)
+ - Write enhanced image data to various output formats:
+   - AWIPS NetCDF
+   - Geotiff
+   - Ninjotiff
+   - HDF5 (containing all datasets for a scene)
+ - Geotiff writing that allows both fill value luminance band geotiff and alpha band masking
+ - Configurable enhancements with enhancement configurations having defaults per format being written
+ - Enhancements that may include linear, square root, histogram, piece-wise functions (multiple parts), or look up tables
+ - True color and false color composites with more possible in the future
+
+### Scenario 3: as a library in trollduction
 
 For the installation, mpop should be automatically installable and available from a standard place, like pypi. Fresh releases should be available with new feature short after they come out.
 
