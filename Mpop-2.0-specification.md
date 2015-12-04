@@ -27,7 +27,7 @@ Coastline/graticule overlay should also be easy.
 Memory footprint should be as small as possible, since the user will most likely run on a desktop computer.
 
 Data formats that mpop 2 must support is at least the same as mpop 1, namely:
- * H/L-RIT format a provided by Eumetsat for the different geostationary satellites
+ * H/L-RIT format as provided by Eumetsat for the different geostationary satellites
  * MODIS l1b
  * HRPT-AAPP l1b
  * EPS l1b
@@ -35,6 +35,8 @@ Data formats that mpop 2 must support is at least the same as mpop 1, namely:
  * NOAA GAC and LAC l1b
  * Sentinel 1 l1b
  * NWCSAF MSG and PPS l2 (at least CMa, CT, CTTH, CPP)
+
+This will include concatenation of granule based data.
 
 ### Scenario 2: as a library in Polar2Grid
 
