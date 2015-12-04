@@ -16,9 +16,11 @@ In order to process the data, the basic array operations need to be available to
 
 Available composites for a given sensor/platform should be available from the command line.
 
+Custom composites must be easy to add, either on the prompt or in a file to be loaded on the fly by mpop for the user to be able to save its work.
+
 Visualization of the data is important and should be an easy one-line, like eg `show(my_dataset)`. In a similar way, saving the data to disk should be simple, for example `save(dataset, filename)`, with sensible defaults provided depending on the filename extension (eg. geotiff for `.tif`, netcdf for `.nc`). Saving several datasets at once would be nice to have.
 
-Resampling of the dataset should be easily available, with sensible defaults. The list of available resampling methods should be available from the command line.
+Resampling of the dataset should be easily available, with sensible defaults. The list of available resampling methods should be available from the command line, and possibly the list of predefined areas. Defining new areas must be available both from the python prompt and in a custom file.
 
 Coastline/graticule overlay should also be easy.
 
