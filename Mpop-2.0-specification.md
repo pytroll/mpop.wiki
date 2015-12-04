@@ -24,6 +24,16 @@ Coastline/graticule overlay should also be easy.
 
 Memory footprint should be as small as possible, since the user will most likely run on a desktop computer.
 
+Data formats that mpop 2 must support is at least the same as mpop 1, namely:
+ * H/L-RIT format a provided by Eumetsat for the different geostationary satellites
+ * MODIS l1b
+ * HRPT-AAPP l1b
+ * EPS l1b
+ * VIIRS SDR l1b
+ * NOAA GAC and LAC l1b
+ * Sentinel 1 l1b
+ * NWCSAF MSG and PPS l2 (at least CMa, CT, CTTH, CPP)
+
 ### Scenario 2: as a library in Polar2Grid
 
 Polar2Grid is an all-in-one pre-compiled 64-bit Linux tarball that provides individual bash scripts to create gridded images of satellite imagery data. Mpop 2.0 will act as the internal library used by a future version of Polar2Grid. Eventually Mpop 2.0 will replace all of the core functionality of Polar2Grid. Mpop 2.0 must be able to replace the existing features of Polar2Grid. Not all features must be implemented for the initial versions of Mpop 2.0, but they must not be prohibited by the design.
